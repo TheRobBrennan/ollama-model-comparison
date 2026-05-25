@@ -1,0 +1,12 @@
+{
+  "name": "ollama-model-comparison",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Side-by-side comparison of locally-hosted Ollama models on identical coding scenarios",
+  "scripts": {
+    "launch:gpt-oss": "ollama launch claude --model gpt-oss:20b",
+    "launch:gemma4": "ollama launch claude --model gemma4:e2b",
+    "scenario:01:gpt-oss": "bash scripts/run-scenario.sh gpt-oss 01-express-server",
+    "scenario:01:gemma4": "bash scripts/run-scenario.sh gemma4 01-express-server"
+  }
+}
