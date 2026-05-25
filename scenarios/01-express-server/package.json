@@ -1,0 +1,9 @@
+{
+  "name": "scenario-01-express-server",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Shared dependencies for scenario 01 — Express server",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

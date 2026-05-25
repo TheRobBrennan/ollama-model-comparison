@@ -3,6 +3,16 @@
   "version": "0.0.0",
   "private": true,
   "description": "Side-by-side comparison of locally-hosted Ollama models on identical coding scenarios",
+  "homepage": "https://github.com/TheRobBrennan/ollama-model-comparison#readme",
+  "bugs": {
+    "url": "https://github.com/TheRobBrennan/ollama-model-comparison/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheRobBrennan/ollama-model-comparison.git"
+  },
+  "license": "MIT",
+  "author": "Rob Brennan <rob@sploosh.ai>",
   "scripts": {
     "launch:gpt-oss": "ollama launch claude --model gpt-oss:20b",
     "launch:gemma4": "ollama launch claude --model gemma4:e2b",
